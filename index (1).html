@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Falcon Nest Integrated Workforce Solutions - manpower supply, recruitment & staffing, HR & payroll, security, catering and facility management services.">
+<meta name="theme-color" content="#071b3a">
+<title>Falcon Nest | Integrated Workforce Solutions</title>
+<style>
+:root{--navy:#071b3a;--navy2:#0d2b55;--gold:#d4af37;--gold2:#f0d77b;--white:#fff;--light:#f5f7fb;--text:#24324a;--muted:#667085;--shadow:0 14px 40px rgba(7,27,58,.12)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Arial,Helvetica,sans-serif;color:var(--text);background:#fff;line-height:1.6}
+a{text-decoration:none;color:inherit}
+.container{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:1000;background:rgba(7,27,58,.97);box-shadow:0 4px 20px rgba(0,0,0,.15)}
+.nav{min-height:78px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{display:flex;align-items:center;gap:12px;color:#fff;font-weight:800;letter-spacing:.5px}
+.logo-mark{width:44px;height:44px;border:2px solid var(--gold);border-radius:12px;display:grid;place-items:center;color:var(--gold);font-size:22px;font-weight:900}
+.logo small{display:block;color:var(--gold2);font-size:10px;letter-spacing:1.4px}
+nav{display:flex;gap:25px;align-items:center}
+nav a{color:#fff;font-weight:600;font-size:14px}
+nav a:hover{color:var(--gold2)}
+.menu{display:none;background:none;border:0;color:#fff;font-size:28px}
+.btn{display:inline-block;padding:13px 21px;border-radius:8px;font-weight:800;transition:.25s;border:1px solid transparent}
+.btn-gold{background:var(--gold);color:var(--navy)}
+.btn-gold:hover{background:var(--gold2);transform:translateY(-2px)}
+.btn-outline{border-color:var(--gold);color:var(--gold);margin-left:8px}
+.btn-outline:hover{background:var(--gold);color:var(--navy)}
+.hero{background:linear-gradient(135deg,#071b3a 0%,#0d2b55 65%,#123b70 100%);color:#fff;padding:105px 0 95px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;width:360px;height:360px;border:1px solid rgba(212,175,55,.25);border-radius:50%;right:-100px;top:-100px}
+.badge{display:inline-block;color:var(--gold2);border:1px solid rgba(212,175,55,.55);padding:7px 13px;border-radius:50px;font-size:12px;font-weight:800;letter-spacing:1px;margin-bottom:20px}
+.hero h1{font-size:clamp(40px,6vw,70px);line-height:1.03;max-width:760px;margin-bottom:22px}
+.hero h1 span{color:var(--gold2)}
+.hero p{font-size:18px;color:#dce5f4;max-width:700px;margin-bottom:30px}
+.hero-points{display:flex;flex-wrap:wrap;gap:12px;margin-top:25px;color:#dce5f4;font-size:14px}
+.hero-points span{padding:7px 12px;background:rgba(255,255,255,.08);border-radius:20px}
+section{padding:85px 0}
+.section-head{text-align:center;max-width:720px;margin:0 auto 45px}
+.kicker{color:#9b7a13;font-size:12px;font-weight:900;letter-spacing:2px;text-transform:uppercase}
+.section-head h2{font-size:38px;color:var(--navy);margin:8px 0 12px}
+.section-head p{color:var(--muted)}
+.about{background:var(--light)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}
+.about-card{background:#fff;border-radius:18px;padding:35px;box-shadow:var(--shadow);border-top:4px solid var(--gold)}
+.about-card h3{color:var(--navy);font-size:25px;margin-bottom:14px}
+.about-card p{margin-bottom:14px;color:#526075}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:15px}
+.stat{padding:25px;border-radius:14px;background:var(--navy);color:#fff}
+.stat strong{display:block;color:var(--gold2);font-size:25px}
+.services{background:#fff}
+.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.service{padding:28px;border:1px solid #e6eaf0;border-radius:16px;background:#fff;box-shadow:0 8px 24px rgba(7,27,58,.06);transition:.25s}
+.service:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:rgba(212,175,55,.55)}
+.icon{font-size:32px;margin-bottom:14px}
+.service h3{color:var(--navy);margin-bottom:8px}
+.service p{color:var(--muted);font-size:15px}
+.highlight{background:linear-gradient(135deg,var(--navy),#123b70);color:#fff}
+.highlight .section-head h2{color:#fff}
+.payroll{display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:stretch}
+.payroll-box{padding:35px;border:1px solid rgba(212,175,55,.35);border-radius:18px;background:rgba(255,255,255,.06)}
+.payroll-box h3{color:var(--gold2);font-size:26px;margin-bottom:12px}
+.payroll-box li{margin:10px 0;list-style:none;color:#e4ebf6}
+.payroll-box li:before{content:"✓";color:var(--gold2);font-weight:900;margin-right:10px}
+.jobs{background:var(--light)}
+.job-card{max-width:900px;margin:auto;background:#fff;padding:35px;border-radius:18px;box-shadow:var(--shadow);text-align:center}
+.eligibility{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin:22px 0}
+.eligibility span{background:#eef2f8;color:var(--navy);padding:9px 14px;border-radius:30px;font-weight:700;font-size:14px}
+.contact{background:#fff}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:25px}
+.contact-card{padding:32px;border-radius:18px;background:var(--light);border:1px solid #e5e9f0}
+.contact-card h3{color:var(--navy);margin-bottom:18px}
+.contact-item{margin:15px 0}
+.contact-item strong{display:block;color:var(--navy)}
+.contact-item a{color:#8b6c0e;font-weight:700}
+.address{color:var(--muted)}
+footer{background:#041328;color:#cbd5e1;padding:35px 0 20px}
+.footer-grid{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer strong{color:var(--gold2)}
+footer p{font-size:13px;margin:5px 0}
+.floating{position:fixed;right:18px;bottom:18px;z-index:999;background:#25D366;color:#fff;padding:14px 18px;border-radius:50px;font-weight:900;box-shadow:0 8px 25px rgba(0,0,0,.2)}
+@media(max-width:800px){
+ nav{display:none;position:absolute;top:78px;left:0;right:0;background:var(--navy);padding:20px;flex-direction:column;align-items:flex-start}
+ nav.open{display:flex}
+ .menu{display:block}
+ .about-grid,.payroll,.contact-grid{grid-template-columns:1fr}
+ .service-grid{grid-template-columns:1fr 1fr}
+ .hero{padding:80px 0}
+}
+@media(max-width:520px){
+ .service-grid{grid-template-columns:1fr}
+ .hero h1{font-size:43px}
+ .btn{width:100%;text-align:center;margin:5px 0!important}
+ .stats{grid-template-columns:1fr}
+ section{padding:65px 0}
+ .section-head h2{font-size:31px}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container nav">
+    <a class="logo" href="#home">
+      <div class="logo-mark">FN</div>
+      <div>FALCON NEST<small>INTEGRATED WORKFORCE SOLUTIONS</small></div>
+    </a>
+    <button class="menu" aria-label="Open menu" onclick="document.querySelector('nav').classList.toggle('open')">☰</button>
+    <nav>
+      <a href="#about">About</a><a href="#services">Services</a><a href="#payroll">HR & Payroll</a><a href="#jobs">Jobs</a><a href="#contact">Contact</a>
+      <a class="btn btn-gold" href="https://wa.me/919908993702?text=Hello%20Falcon%20Nest%2C%20I%20would%20like%20to%20discuss%20your%20services." target="_blank">WhatsApp</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="container">
+    <div class="badge">TRUSTED WORKFORCE & BUSINESS SUPPORT</div>
+    <h1>Building People.<br><span>Powering Futures.</span></h1>
+    <p>Reliable workforce and integrated business support solutions for organizations that value people, productivity and professional service.</p>
+    <a class="btn btn-gold" href="#contact">Get a Quote</a>
+    <a class="btn btn-outline" href="tel:+919908993702">Call +91 99089 93702</a>
+    <div class="hero-points"><span>✓ Skilled Workforce</span><span>✓ Professional Coordination</span><span>✓ HR & Payroll Support</span><span>✓ Integrated Solutions</span></div>
+  </div>
+</section>
+
+<section class="about" id="about">
+ <div class="container">
+  <div class="section-head"><div class="kicker">About Us</div><h2>One Partner. Multiple Workforce Solutions.</h2><p>Practical workforce and support services designed around your operational requirements.</p></div>
+  <div class="about-grid">
+   <div class="about-card">
+    <h3>Falcon Nest Integrated Workforce Solutions</h3>
+    <p>We provide dependable workforce and business support services to help organizations manage people and day-to-day operational requirements.</p>
+    <p>Our portfolio covers manpower supply, recruitment & staffing, HR & payroll, security, catering and facility management.</p>
+    <p><strong>Our commitment:</strong> dependable service, responsive coordination and professional workforce support.</p>
+   </div>
+   <div class="stats">
+    <div class="stat"><strong>06+</strong>Integrated Services</div>
+    <div class="stat"><strong>24/7</strong>Workforce Support Approach</div>
+    <div class="stat"><strong>Skilled</strong>Manpower Network</div>
+    <div class="stat"><strong>Professional</strong>Client Coordination</div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="services" id="services">
+ <div class="container">
+  <div class="section-head"><div class="kicker">Our Services</div><h2>Integrated Solutions Under One Roof</h2><p>Flexible workforce and operational support for businesses of different sizes and requirements.</p></div>
+  <div class="service-grid">
+   <div class="service"><div class="icon">👥</div><h3>Manpower Supply</h3><p>Skilled, semi-skilled and unskilled workforce supply based on client requirements.</p></div>
+   <div class="service"><div class="icon">🔎</div><h3>Recruitment & Staffing</h3><p>Candidate sourcing and staffing support aligned with job profiles and client needs.</p></div>
+   <div class="service"><div class="icon">📋</div><h3>HR & Payroll Solutions</h3><p>Attendance, salary processing, payroll coordination and workforce documentation support.</p></div>
+   <div class="service"><div class="icon">🛡️</div><h3>Security Services</h3><p>Security workforce support for organizational premises and operational requirements.</p></div>
+   <div class="service"><div class="icon">🍽️</div><h3>Catering Services</h3><p>Workplace catering support for business and workforce environments.</p></div>
+   <div class="service"><div class="icon">🏢</div><h3>Facility Management</h3><p>Facility support services focused on smooth, efficient workplace operations.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="highlight" id="payroll">
+ <div class="container">
+  <div class="section-head"><div class="kicker">Featured Solution</div><h2>HR & Payroll Solutions</h2><p>Reliable support for attendance, salary processing and workforce documentation.</p></div>
+  <div class="payroll">
+   <div class="payroll-box"><h3>Make Payroll Management Easier</h3><ul><li>Attendance & workforce data coordination</li><li>Monthly salary processing support</li><li>Employee master data & documentation</li><li>Payroll coordination and reporting</li><li>Workforce records & compliance support</li></ul></div>
+   <div class="payroll-box"><h3>Need Payroll Support?</h3><p style="color:#dce5f4;margin-bottom:20px">Talk to our team about your workforce size, salary process and documentation requirements.</p><a class="btn btn-gold" href="https://wa.me/917698540551?text=Hello%20Falcon%20Nest%2C%20I%20need%20HR%20%26%20Payroll%20support." target="_blank">Discuss Payroll</a></div>
+  </div>
+ </div>
+</section>
+
+<section class="jobs" id="jobs">
+ <div class="container">
+  <div class="section-head"><div class="kicker">Career Opportunities</div><h2>Looking for a Job?</h2><p>We connect candidates with suitable workforce opportunities based on current client requirements.</p></div>
+  <div class="job-card">
+   <h3 style="color:var(--navy);font-size:26px">Current & Upcoming Openings</h3>
+   <div class="eligibility"><span>ITI</span><span>Diploma</span><span>10th</span><span>12th</span><span>Unskilled</span></div>
+   <p style="color:var(--muted);margin-bottom:22px">Contact our recruitment team for current vacancies, location, salary, eligibility and joining details.</p>
+   <a class="btn btn-gold" href="https://wa.me/919908993702?text=Hello%20Falcon%20Nest%2C%20I%20am%20interested%20in%20job%20opportunities." target="_blank">Ask About Jobs</a>
+ </div>
+ </div>
+</section>
+
+<section class="contact" id="contact">
+ <div class="container">
+  <div class="section-head"><div class="kicker">Contact Us</div><h2>Let's Discuss Your Requirement</h2><p>Workforce, recruitment, payroll or operational support — our team is ready to discuss your requirement.</p></div>
+  <div class="contact-grid">
+   <div class="contact-card">
+    <h3>Management & Direct Contact</h3>
+    <div class="contact-item"><strong>Managing Director — Bishnu Kant Mishra</strong><a href="tel:+919908993702">+91 99089 93702</a></div>
+    <div class="contact-item"><strong>Managing Director — Bhaskhar Dubey</strong><a href="tel:+917698540551">+91 76985 40551</a></div>
+    <div class="contact-item"><strong>Email</strong><a href="mailto:falconnest.iws0826@gmail.com">falconnest.iws0826@gmail.com</a></div>
+   </div>
+   <div class="contact-card">
+    <h3>Office</h3>
+    <p class="address">A4, Vrajdham Society,<br>Haweli Road, Makarpura,<br>Vadodara, Gujarat – 390014</p>
+    <div style="margin-top:22px"><a class="btn btn-gold" href="https://wa.me/919908993702?text=Hello%20Falcon%20Nest%2C%20I%20would%20like%20to%20make%20an%20enquiry." target="_blank">Chat on WhatsApp</a></div>
+   </div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="container footer-grid">
+  <div><strong>FALCON NEST INTEGRATED WORKFORCE SOLUTIONS</strong><p>Manpower • Recruitment • HR & Payroll • Security • Catering • Facility Management</p></div>
+  <div><p>© 2026 Falcon Nest Integrated Workforce Solutions.</p><p>All Rights Reserved.</p></div>
+ </div>
+</footer>
+
+<a class="floating" href="https://wa.me/919908993702?text=Hello%20Falcon%20Nest%2C%20I%20would%20like%20to%20make%20an%20enquiry." target="_blank">💬 WhatsApp</a>
+
+</body>
+</html>
